@@ -1,0 +1,17 @@
+<h2>Add Farmer</h2>
+
+<form [formGroup]="form" (ngSubmit)="addFarmer()">
+  <input formControlName="name" placeholder="Name">
+  <input formControlName="village" placeholder="Village">
+  <button type="submit">Add</button>
+</form>
+
+<hr>
+
+<h2>Farmers List</h2>
+
+<ul>
+  <li *ngFor="let f of farmers">
+    {{f.name}} - {{f.village}}
+  </li>
+</ul>
